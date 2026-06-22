@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feedback Analytics Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Feedback Analytics Hub</h1>
+
+    <form id="feedbackForm">
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Your Name"
+            required
+        >
+
+        <textarea
+            id="feedback"
+            placeholder="Write feedback..."
+            required
+        ></textarea>
+
+        <select id="sentiment">
+            <option>Positive</option>
+            <option>Neutral</option>
+            <option>Negative</option>
+        </select>
+
+        <button type="submit">
+            Submit Feedback
+        </button>
+
+    </form>
+
+    <div class="stats">
+
+        <h2>Analytics</h2>
+
+        <p>Positive: <span id="positive">0</span></p>
+
+        <p>Neutral: <span id="neutral">0</span></p>
+
+        <p>Negative: <span id="negative">0</span></p>
+
+    </div>
+
+    <div class="feedback-list">
+
+        <h2>All Feedback</h2>
+
+        <ul id="feedbacks"></ul>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
